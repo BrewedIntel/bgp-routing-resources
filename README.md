@@ -90,7 +90,7 @@ Global ranking of AS influence and connectivity.
 Visual ASN traversal tools.
 
 ### **GeoCables**
-https://geocables.com/submarine-cable-map
+https://geocables.com/submarine-cable-map 
 Live submarine cable map with latency monitoring, incident timelines, and country-level outage tracking.
 
 ---
