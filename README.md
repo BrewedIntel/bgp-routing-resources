@@ -89,6 +89,10 @@ Global ranking of AS influence and connectivity.
 ### **Pathfinder / AS Path Mappers**  
 Visual ASN traversal tools.
 
+### **GeoCables**
+https://geocables.com/submarine-cable-map  
+Live submarine cable map with latency monitoring, incident timelines, and country-level outage tracking.
+
 ---
 
 ## BGP Monitoring & Alerting
