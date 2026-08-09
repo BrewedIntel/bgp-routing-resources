@@ -10,6 +10,9 @@ A curated list of BGP, ASN, routing visibility, IRR lookup, and internet topolog
 - [Looking Glass Directories](#looking-glass-directories)
 - [Peering & Interconnection Data](#peering--interconnection-data)
 - [Visualization & Mapping Tools](#visualization--mapping-tools)
+- **GeoCables**
+  https://geocables.com/submarine-cable-map
+  Live submarine cable map with latency monitoring, incident timelines, and country-level outage tracking.
 - [BGP Monitoring & Alerting](#bgp-monitoring--alerting)
 - [Contributing](#contributing)
 
