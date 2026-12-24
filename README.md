@@ -97,6 +97,12 @@ Visual ASN traversal tools.
 https://github.com/nttgin/BGPalerter  
 Real-time monitoring for hijacks, leaks, and visibility losses.
 
+### **probectl**
+
+https://github.com/ctlplne/probectl
+
+Tracks route announcements and withdrawals from public collectors and an operator’s own routers.
+
 ---
 
 ## Contributing
